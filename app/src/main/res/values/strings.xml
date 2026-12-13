@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Student Hub</string>
+    <string name="share_text">Student Hub: a simple Android app for exploring useful study topics for students.</string>
+    <string name="share_chooser">Share Student Hub</string>
+    <string name="share_unavailable">No app is available to share this text.</string>
+</resources>
